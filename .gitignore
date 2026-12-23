@@ -1,0 +1,5 @@
+node_modules/
+public/mpc.js
+public/mpc.wasm
+mpc
+mpc.exe

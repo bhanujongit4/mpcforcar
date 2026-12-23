@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npm run build:wasm",
+  "outputDirectory": "public",
+  "cleanUrls": true
+}
